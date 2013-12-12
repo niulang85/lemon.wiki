@@ -1,8 +1,14 @@
-应@caiye1985 同学的建议，将大概的开发计划记录如下：
+# 如何参与项目？
 
-项目的文档，主要放在http://www.mossle.com 中。每个迭代的时间与包含的详细功能在https://github.com/xuhuisheng/lemon/issues 。
+项目的文档，主要放在http://www.mossle.com 中。
+
+每个迭代的时间与包含的详细功能在https://github.com/xuhuisheng/lemon/issues 。
+
+# 远景目标
 
 LemonOA的最终目标是实现一个通用的OA产品，我们对OA的理解是“协同办公”与“知识积累”。
+
+# 核心模块
 
 目前的核心模块包含：用户，组织机构，权限，表单，任务，流程，报表。
 
